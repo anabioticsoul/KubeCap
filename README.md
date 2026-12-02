@@ -35,3 +35,20 @@ KubeCap/
 ├── util/            # Logging and utility functions
 ├── main.go          # Command-line entry point
 └── LICENSE          # MIT License
+```
+
+## Cite this work
+
+If you use KubeCap in your research, please cite the following paper.
+
+Yuhao Liu et al. [KubeCap: A Framework for Capability Minimization in Kubernetes via Static Analysis and LLM-Assisted Rule Inference](https://arxiv.org/abs/2608.26699). *IEEE International Symposium on Software Reliability Engineering (ISSRE)*, 2026.
+
+```bibtex
+@inproceedings{liu2026kubecap,
+  title     = {{KubeCap}: A Framework for Capability Minimization in {Kubernetes} via Static Analysis and {LLM}-Assisted Rule Inference},
+  author    = {Liu, Yuhao and Zhou, Yingnan and Liu, Weijie and Jia, Yan and Liu, Zheli},
+  booktitle = {2026 IEEE 37th International Symposium on Software Reliability Engineering (ISSRE)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2608.26699}
+}
+```
